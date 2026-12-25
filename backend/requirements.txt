@@ -1,0 +1,13 @@
+﻿fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+psycopg[binary]
+redis
+pydantic-settings
+email-validator
+PyJWT
+bcrypt
+python-multipart
+httpx
+pytest
